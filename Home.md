@@ -6,9 +6,15 @@ David's second brain
 - modem-v2.0.3
 
 ### Mo
-- [ ] modem: usb issue, data race
-- [ ] wifi-remote: update /idf
+- [x] modem: usb issue, data race
+- N/A [ ] wifi-remote: update /idf
+- [x] issues
+
+### Tu
+
 - [ ] issues
+- [ ] wifi-remote CI
+- [ ] mull + ws-transport investigate
 
 ---
 Long term
