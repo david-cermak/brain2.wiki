@@ -11,10 +11,13 @@ David's second brain
 - [x] issues
 
 ### Tu
-
 - [ ] issues
-- [ ] wifi-remote CI
+- [x] wifi-remote CI
 - [ ] mull + ws-transport investigate
+
+### We
+- [ ] modem test, prepare for release
+- [ ] issues
 
 ---
 Long term
