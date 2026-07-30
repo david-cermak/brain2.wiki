@@ -5,19 +5,24 @@ David's second brain
 - ws transport: unit-tests
 - modem-v2.0.3
 
-### Mo
+### Mon
 - [x] modem: usb issue, data race
 - N/A [ ] wifi-remote: update /idf
 - [x] issues
 
-### Tu
+### Tue
 - [ ] issues
 - [x] wifi-remote CI
-- [ ] mull + ws-transport investigate
 
-### We
-- [ ] modem test, prepare for release
+### Wed
+- [x] modem test, prepare for release
 - [ ] issues
+- [x] mull + ws-transport investigate
+
+### Thu
+- [ ] modem test, prepare for release
+- [ ] mdns, browse + PS RAM
+- [ ] minor issues
 
 ---
 Long term
