@@ -20,9 +20,13 @@ David's second brain
 - [x] mull + ws-transport investigate
 
 ### Thu
-- [ ] modem test, prepare for release
+- [x] modem test, prepare for release
 - [ ] mdns, browse + PS RAM
-- [ ] minor issues
+- [x] minor issues -- mosquitto v2.0.20~9 released
+
+### Fri
+- [ ] modem release v2.1.0
+- [ ] issues
 
 ---
 Long term
