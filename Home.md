@@ -5,6 +5,10 @@ David's second brain
 
 ### Mon
 - [ ] review accumulated work
+- [ ] review Vikram's PR (lws, libsrtp)
+- [ ] mdns/ipv6 issue
+- [ ] mdns PRs (Thread team)
+- [ ] eppp retry count
 
 
 ## Week 32-33: vacation
