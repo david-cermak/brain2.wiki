@@ -1,5 +1,14 @@
 David's second brain
 
+## Week 34:
+- backlog + accumulated work
+
+### Mon
+- [ ] review accumulated work
+
+
+## Week 32-33: vacation
+
 ## Week 31:
 - backlog ~3
 - ws transport: unit-tests
