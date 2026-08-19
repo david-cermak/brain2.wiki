@@ -8,7 +8,15 @@ David's second brain
 - [ ] review Vikram's PR (lws, libsrtp)
 - [ ] mdns/ipv6 issue
 - [ ] mdns PRs (Thread team)
-- [ ] eppp retry count
+- [x] eppp retry count
+
+### Tue
+- [x] review Vikram's PR (lws, libsrtp)
+
+## Wed
+- [ ] mdns PRs (Thread team)
+- [ ] bump updated components (lws + eppp)
+- [ ] fix ethernet_init build failures
 
 
 ## Week 32-33: vacation
