@@ -15,8 +15,12 @@ David's second brain
 
 ## Wed
 - [ ] mdns PRs (Thread team)
-- [ ] bump updated components (lws + eppp)
-- [ ] fix ethernet_init build failures
+- [x] bump updated components (lws + eppp)
+- [x] fix ethernet_init build failures
+
+## Thu
+- [ ] mdns PRs (Thread team)
+- [ ] IDF/lwip MRs (Abhik)
 
 
 ## Week 32-33: vacation
